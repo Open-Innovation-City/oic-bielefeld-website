@@ -28,6 +28,7 @@
     - "Community Building"
   email: "maria.goncalves@bielefeld.de"
   animation_delay: 0.3
+  active: false
 
 - name: "Lisa Meyer"
   role: "Office Managerin"

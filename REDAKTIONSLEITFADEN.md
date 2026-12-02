@@ -49,6 +49,35 @@ Alle Änderungen werden über GitHub gemacht und automatisch auf der Website ver
 ### Teammitglied bearbeiten:
 Finde den entsprechenden Eintrag und ändere die gewünschten Felder.
 
+### Teammitglied deaktivieren (z.B. bei Austritt):
+
+**Neu seit Dezember 2026:** Wenn jemand das Team verlässt, soll die Person nicht mehr auf der Startseite als Team-Kachel erscheinen – aber ihre Autorinnenseite und ihre bisherigen Blog-Beiträge sollen weiterhin mit Namen und Profil sichtbar bleiben.
+
+Dafür ergänzt du im Eintrag der Person in `_data/team.yml` die Zeile `active: false`:
+
+```yaml
+- name: "Max Mustermann"
+  role: "Position/Titel"
+  image: "/assets/images/team/max.png"
+  expertise:
+    - "Fachgebiet 1"
+    - "Fachgebiet 2"
+  email: "max.mustermann@bielefeld.de"
+  animation_delay: 0.7
+  active: false
+```
+
+**Was passiert dadurch?**
+- ✅ Die Person verschwindet aus der Team-Übersicht auf der Startseite
+- ✅ Die Autorinnenseite (`/autoren/<name>/`) bleibt weiterhin erreichbar
+- ✅ Die Autor-Karte auf ihren bestehenden Blog-Beiträgen bleibt unverändert sichtbar
+- ✅ Verweise in `_data/projects.yml` (`responsible`) bleiben funktionsfähig
+
+**Wichtig:**
+- **Nichts löschen!** Weder den Eintrag in `team.yml`, noch die Autorinnenseite in `autoren/`, noch `authors`/`author` in bestehenden Beiträgen
+- Die Zeile `active: false` reicht aus – kein weiterer Schritt nötig
+- Soll die Person später wieder aktiv werden, einfach die Zeile `active: false` wieder entfernen
+
 ## Events anlegen
 
 **Datei:** `_data/events.yml`
@@ -1059,4 +1088,4 @@ Bei technischen Problemen oder Konflikten: jens.edler@bielefeld.de
 
 ---
 
-*Letzte Änderung: November 2026 | Version 1.7*
+*Letzte Änderung: Dezember 2026 | Version 1.8*

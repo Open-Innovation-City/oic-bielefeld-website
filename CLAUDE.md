@@ -74,6 +74,9 @@ Edit `_data/team.yml` with required fields:
   animation_delay: 0.2  # For staggered animations
 ```
 
+**Deactivating a team member (e.g. left the organization):**
+Add `active: false` to their entry in `_data/team.yml`. This hides them from the homepage team grid (`index.html`, filtered via `where_exp: "member", "member.active != false"`) while keeping their author page, author-card on existing posts, and `responsible` references in `_data/projects.yml` fully intact — the member stays a valid author, just not a current team card. Do **not** delete the team.yml entry, the author page in `autoren/`, or rewrite `authors`/`author` on their posts.
+
 ### Author Pages
 
 **New as of February 2026:** Each team member has a dedicated author page at `/autoren/<slug>/` showing their profile and all their blog posts.
