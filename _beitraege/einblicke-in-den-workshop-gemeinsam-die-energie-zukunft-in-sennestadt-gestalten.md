@@ -13,7 +13,7 @@ Wie kann ein Digitaler Zwilling dazu beitragen, unterschiedliche Akteure der Ene
 
 Im Projekt erproben wir anhand eines digitalen Abbilds des Stadtteils, welchen Mehrwert ein Digitaler Zwilling für unterschiedliche kommunale Aufgabenstellungen bieten kann. Einer der Anwendungsfälle beschäftigt sich mit der Energiewende am Beispiel der Sennestadt. In diesem Zusammenhang haben wir am 19. November verschiedene Akteure der Energiewende zu einem gemeinsamen Workshop ins Innovation Office eingeladen.
 
-![Hier ist ein Gruppenbild von allen Teilnehmenden Personen zu sehen.](/assets/images/events/innovation-gym-fuer-die-stadtverwaltung/innovation_gym_00038.jpeg)
+![Hier ist ein Gruppenbild von den Teilnehmenden Personen zu sehen.](/assets/images/events/erngiezukunft_sennestadt_2026/Workshop_Energie-Zukunft_Sennestadt00013.jpeg)
  
 ### Unterschiedliche Perspektiven an einem „Tisch“
 Unter dem Motto „Gemeinsam die Energie-Zukunft in Sennestadt gestalten“ kamen Vertreterinnen und Vertreter der Hochschule Bielefeld, der Sennestadt GmbH, des Umweltamtes der Stadt Bielefeld, der Stadtwerke Bielefeld, der Energiegemeinschaft Sennestadt, der BIEGE eG, von Energie Impuls OWL, der Stahlgießerei Reinhard Tweer sowie der Freien Scholle zusammen.
