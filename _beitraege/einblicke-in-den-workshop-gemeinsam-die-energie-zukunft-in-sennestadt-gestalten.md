@@ -6,7 +6,7 @@ authors:
 categories:
   - "Projekte"
 date: 2026-12-14
-header_image: "/assets/images/events/innovation-gym-fuer-die-stadtverwaltung/innovation_gym_00038.jpeg"
+header_image: "/assets/images/events/erngiezukunft_sennestadt_2026/Workshop_Energie-Zukunft_Sennestadt00013.jpeg"
 ---
 
 Wie kann ein Digitaler Zwilling dazu beitragen, unterschiedliche Akteure der Energiewende zusammenzubringen, komplexe Zusammenhänge verständlich zu machen und neue Kooperationen anzustoßen? Mit dieser Frage haben wir uns im Rahmen des Projekts „Digitaler Zwilling – Stadtlabor Sennestadt“ beschäftigt.
@@ -38,4 +38,4 @@ Auch für die Energie-Anwendung des Digitalen Zwillings hat sich bereits eine we
 
 **Unser Fazit:** Werkzeuge wie der Digitale Zwilling können als Ausgangspunkt für den gemeinsamen Dialog dienen. Wir sind daher gespannt, welche Kooperationen aus diesem Dialog für die Energie-Zukunft in Sennestadt entstehen. 
 
-{% include gallery.html folder="/assets/images/events/innovation-gym-fuer-die-stadtverwaltung" %}
+{% include gallery.html folder="/assets/images/events/erngiezukunft_sennestadt_2026" %} 
